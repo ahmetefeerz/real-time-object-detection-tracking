@@ -18,7 +18,8 @@ _Last updated: 2026-12-12_
 | Tracking evaluation (MOTA, MOTP, ID switches, IDF1) | implemented; verified against hand-computed cases only |
 | Optimization study (model size, FP16, resolution, batch, stride, threaded decode, async write) | `docs/PERFORMANCE.md`, median of 3 runs |
 | Plots: FPS timeline, latency breakdown, track-ID timeline, model trade-off, PR curve | `docs/assets/` |
-| README, THIRD_PARTY_NOTICES, LICENSE (AGPL-3.0), .gitignore, requirements, pyproject, GitHub Actions | files present; secret/personal-path scan clean |
+| README, THIRD_PARTY_NOTICES, LICENSE (AGPL-3.0), .gitignore, requirements, pyproject | files present; secret/personal-path scan clean |
+| GitHub Actions CI (Ubuntu + Windows, Python 3.12, CPU) | run 48972769803 passed: health check + full test suite incl. real yolo26n inference |
 
 ## Key measured results
 - Default (yolo26s, CUDA, 1080p, writing video): **36.2 FPS** wall-clock, p50 26.3 ms / p95 34.2 ms.
@@ -30,7 +31,7 @@ _Last updated: 2026-12-12_
 - Tracking metrics on real ground truth (MOT17 is about 5.5 GB; not downloaded). Status: **unavailable**.
 - HOTA: not implemented.
 - Webcam path: implemented, **not tested on hardware**.
-- GitHub Actions workflow written but **not yet run on GitHub** (no remote; nothing committed).
+
 - Detection accuracy on a held-out set (COCO val2017): not run.
 
 ## Known issues
