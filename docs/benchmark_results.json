@@ -1,0 +1,328 @@
+{
+  "source": "data/videos/bangkok_traffic.webm",
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_logical_cores": 12,
+    "ram_total_gb": 15.78,
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "cuda_runtime": "12.8",
+    "cudnn": 91900,
+    "opencv": "5.1.0",
+    "ultralytics": "8.4.234",
+    "device": "cuda:0"
+  },
+  "rows": [
+    {
+      "label": "yolo26n \u00b7 cuda \u00b7 fp32 \u00b7 640",
+      "model": "yolo26n.pt",
+      "device": "cuda",
+      "repeats": 3,
+      "frames": 706,
+      "fps_pipeline": 48.48553717865558,
+      "fps_pipeline_range": [
+        48.28277724151489,
+        49.25529148328022
+      ],
+      "fps_wall_clock_source_frames": 47.900844261306666,
+      "fps_inference": 68.73423797256407,
+      "fps_inference_range": [
+        68.68415178367904,
+        69.80641337577461
+      ],
+      "detect_ms_p50": 18.601700001454446,
+      "total_ms_p50": 19.87945000291802,
+      "total_ms_p95": 27.628999998341897,
+      "unique_track_ids": 204,
+      "memory_last_run": {
+        "process_rss_mb": 1854.25,
+        "cuda_max_allocated_mb": 101.58837890625,
+        "cuda_max_reserved_mb": 350.0
+      },
+      "coco128_mAP50-95": 0.48906130493621525
+    },
+    {
+      "label": "yolo26s \u00b7 cuda \u00b7 fp32 \u00b7 640 (default)",
+      "model": "yolo26s.pt",
+      "device": "cuda",
+      "repeats": 3,
+      "frames": 706,
+      "fps_pipeline": 46.55679926525648,
+      "fps_pipeline_range": [
+        46.04406586468425,
+        49.16558826740515
+      ],
+      "fps_wall_clock_source_frames": 45.93348937651269,
+      "fps_inference": 65.9343826139593,
+      "fps_inference_range": [
+        65.0759943159744,
+        70.21691245168738
+      ],
+      "detect_ms_p50": 19.37790000010864,
+      "total_ms_p50": 20.979649991204496,
+      "total_ms_p95": 28.34192500267818,
+      "unique_track_ids": 277,
+      "memory_last_run": {
+        "process_rss_mb": 1881.5859375,
+        "cuda_max_allocated_mb": 148.49951171875,
+        "cuda_max_reserved_mb": 350.0
+      },
+      "coco128_mAP50-95": 0.5770702516086967
+    },
+    {
+      "label": "yolo26m \u00b7 cuda \u00b7 fp32 \u00b7 640",
+      "model": "yolo26m.pt",
+      "device": "cuda",
+      "repeats": 3,
+      "frames": 706,
+      "fps_pipeline": 43.1214037772402,
+      "fps_pipeline_range": [
+        42.70104477055909,
+        45.464375285140974
+      ],
+      "fps_wall_clock_source_frames": 42.563910276975925,
+      "fps_inference": 59.376371505671166,
+      "fps_inference_range": [
+        58.489073448019326,
+        62.748760858303555
+      ],
+      "detect_ms_p50": 20.504100000835024,
+      "total_ms_p50": 22.063549997255905,
+      "total_ms_p95": 31.820475007407367,
+      "unique_track_ids": 276,
+      "memory_last_run": {
+        "process_rss_mb": 1923.046875,
+        "cuda_max_allocated_mb": 250.0009765625,
+        "cuda_max_reserved_mb": 350.0
+      },
+      "coco128_mAP50-95": 0.62024068178474
+    },
+    {
+      "label": "yolo26s \u00b7 cuda \u00b7 fp16 \u00b7 640",
+      "model": "yolo26s.pt",
+      "device": "cuda",
+      "half": true,
+      "repeats": 3,
+      "frames": 706,
+      "fps_pipeline": 44.87976845424479,
+      "fps_pipeline_range": [
+        42.86356420996617,
+        46.07360261914615
+      ],
+      "fps_wall_clock_source_frames": 44.29338674214101,
+      "fps_inference": 62.50630900647394,
+      "fps_inference_range": [
+        59.403470351441875,
+        64.42746661389832
+      ],
+      "detect_ms_p50": 19.75645000129589,
+      "total_ms_p50": 21.31350000126986,
+      "total_ms_p95": 29.966500003865804,
+      "unique_track_ids": 272,
+      "memory_last_run": {
+        "process_rss_mb": 1892.87109375,
+        "cuda_max_allocated_mb": 143.36279296875,
+        "cuda_max_reserved_mb": 350.0
+      }
+    },
+    {
+      "label": "yolo26s \u00b7 cuda \u00b7 fp32 \u00b7 480",
+      "model": "yolo26s.pt",
+      "device": "cuda",
+      "imgsz": 480,
+      "repeats": 3,
+      "frames": 706,
+      "fps_pipeline": 47.220114863200976,
+      "fps_pipeline_range": [
+        46.42857616883791,
+        49.01879548851148
+      ],
+      "fps_wall_clock_source_frames": 46.6246812305431,
+      "fps_inference": 65.03934366410317,
+      "fps_inference_range": [
+        63.93593413636754,
+        68.00224110432998
+      ],
+      "detect_ms_p50": 18.533800004661316,
+      "total_ms_p50": 19.971700006863102,
+      "total_ms_p95": 28.83734999340959,
+      "unique_track_ids": 246,
+      "memory_last_run": {
+        "process_rss_mb": 1916.1328125,
+        "cuda_max_allocated_mb": 181.6748046875,
+        "cuda_max_reserved_mb": 350.0
+      }
+    },
+    {
+      "label": "yolo26s \u00b7 cuda \u00b7 fp32 \u00b7 960",
+      "model": "yolo26s.pt",
+      "device": "cuda",
+      "imgsz": 960,
+      "repeats": 3,
+      "frames": 706,
+      "fps_pipeline": 46.96314699259382,
+      "fps_pipeline_range": [
+        45.060784764984476,
+        47.24823720759309
+      ],
+      "fps_wall_clock_source_frames": 46.32423208601095,
+      "fps_inference": 70.03590698695483,
+      "fps_inference_range": [
+        66.49971035331488,
+        70.3385754405933
+      ],
+      "detect_ms_p50": 19.05205000002752,
+      "total_ms_p50": 20.539699999062577,
+      "total_ms_p95": 28.524025006845477,
+      "unique_track_ids": 274,
+      "memory_last_run": {
+        "process_rss_mb": 1925.234375,
+        "cuda_max_allocated_mb": 257.22509765625,
+        "cuda_max_reserved_mb": 350.0
+      }
+    },
+    {
+      "label": "yolo26s \u00b7 cuda \u00b7 batch 4",
+      "model": "yolo26s.pt",
+      "device": "cuda",
+      "batch_size": 4,
+      "repeats": 3,
+      "frames": 706,
+      "fps_pipeline": 80.97737315977129,
+      "fps_pipeline_range": [
+        78.93367992920648,
+        82.31535300171132
+      ],
+      "fps_wall_clock_source_frames": 79.23945763633371,
+      "fps_inference": 257.9282693718283,
+      "fps_inference_range": [
+        257.0507952831494,
+        267.44010138397226
+      ],
+      "detect_ms_p50": 6.874537500152655,
+      "total_ms_p50": 9.022949996506213,
+      "total_ms_p95": 25.719981247220858,
+      "unique_track_ids": 277,
+      "memory_last_run": {
+        "process_rss_mb": 1926.2734375,
+        "cuda_max_allocated_mb": 170.04931640625,
+        "cuda_max_reserved_mb": 350.0
+      },
+      "coco128_mAP50-95": 0.5770702516086967
+    },
+    {
+      "label": "yolo26s \u00b7 cuda \u00b7 stride 2",
+      "model": "yolo26s.pt",
+      "device": "cuda",
+      "frame_stride": 2,
+      "repeats": 3,
+      "frames": 353,
+      "fps_pipeline": 41.42799971957387,
+      "fps_pipeline_range": [
+        40.81896894432544,
+        41.72000055793703
+      ],
+      "fps_wall_clock_source_frames": 75.40083567866598,
+      "fps_inference": 65.19143331419095,
+      "fps_inference_range": [
+        64.32926501074765,
+        67.35275230328985
+      ],
+      "detect_ms_p50": 19.911100003810134,
+      "total_ms_p50": 22.115899992058985,
+      "total_ms_p95": 33.13851000784774,
+      "unique_track_ids": 192,
+      "memory_last_run": {
+        "process_rss_mb": 1927.97265625,
+        "cuda_max_allocated_mb": 130.35205078125,
+        "cuda_max_reserved_mb": 350.0
+      },
+      "coco128_mAP50-95": 0.5770702516086967
+    },
+    {
+      "label": "yolo26s \u00b7 cuda \u00b7 sync decode",
+      "model": "yolo26s.pt",
+      "device": "cuda",
+      "threaded_decode": false,
+      "repeats": 3,
+      "frames": 706,
+      "fps_pipeline": 30.721335365379407,
+      "fps_pipeline_range": [
+        29.805595189412127,
+        30.98955803286458
+      ],
+      "fps_wall_clock_source_frames": 30.455627476636202,
+      "fps_inference": 71.10844840361415,
+      "fps_inference_range": [
+        69.36120186643127,
+        72.38977826847257
+      ],
+      "detect_ms_p50": 17.86050000009709,
+      "total_ms_p50": 26.880649998929584,
+      "total_ms_p95": 64.81372500275029,
+      "unique_track_ids": 277,
+      "memory_last_run": {
+        "process_rss_mb": 1922.921875,
+        "cuda_max_allocated_mb": 166.84375,
+        "cuda_max_reserved_mb": 350.0
+      },
+      "coco128_mAP50-95": 0.5770702516086967
+    },
+    {
+      "label": "yolo26n \u00b7 cpu \u00b7 fp32 \u00b7 640",
+      "model": "yolo26n.pt",
+      "device": "cpu",
+      "repeats": 3,
+      "frames": 200,
+      "fps_pipeline": 21.661660010689012,
+      "fps_pipeline_range": [
+        21.554280041385653,
+        21.78293207335485
+      ],
+      "fps_wall_clock_source_frames": 21.495612932081976,
+      "fps_inference": 24.215413590226238,
+      "fps_inference_range": [
+        24.055192436048245,
+        24.377321105877492
+      ],
+      "detect_ms_p50": 43.734949998906814,
+      "total_ms_p50": 45.23130000234232,
+      "total_ms_p95": 54.90826000495871,
+      "unique_track_ids": 72,
+      "memory_last_run": {
+        "process_rss_mb": 1987.91015625
+      },
+      "coco128_mAP50-95": 0.48906130493621525
+    },
+    {
+      "label": "yolo26s \u00b7 cpu \u00b7 fp32 \u00b7 640",
+      "model": "yolo26s.pt",
+      "device": "cpu",
+      "repeats": 3,
+      "frames": 200,
+      "fps_pipeline": 11.056251928753854,
+      "fps_pipeline_range": [
+        10.51156384329924,
+        11.109879213928322
+      ],
+      "fps_wall_clock_source_frames": 11.011365844895968,
+      "fps_inference": 11.724030682715151,
+      "fps_inference_range": [
+        11.146513611647547,
+        11.76761404957619
+      ],
+      "detect_ms_p50": 87.71339999657357,
+      "total_ms_p50": 89.39644999918528,
+      "total_ms_p95": 103.56855999525577,
+      "unique_track_ids": 91,
+      "memory_last_run": {
+        "process_rss_mb": 2014.18359375
+      },
+      "coco128_mAP50-95": 0.5770702516086967
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "status": "completed",
+  "reason": null,
+  "metadata": {
+    "source": "data/videos/bangkok_traffic.webm",
+    "is_live": false,
+    "source_fps": 30.0,
+    "source_frames": 706,
+    "width": 1920,
+    "height": 1080,
+    "model": "yolo26s.pt",
+    "device": "cuda:0",
+    "imgsz": 640,
+    "conf": 0.25,
+    "frame_stride": 1,
+    "batch_size": 1,
+    "tracking": true,
+    "started_at": "2026-12-12T12:01:01+00:00"
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_logical_cores": 12,
+    "ram_total_gb": 15.78,
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "cuda_runtime": "12.8",
+    "cudnn": 91900,
+    "opencv": "5.1.0",
+    "ultralytics": "8.4.234",
+    "device": "cuda:0"
+  },
+  "performance": {
+    "frames_processed": 706,
+    "warmup_frames_excluded": 10,
+    "steady_state_frames": 696,
+    "latency_ms": {
+      "decode": {
+        "mean": 13.985723419592569,
+        "p50": 8.198999999876833,
+        "p95": 47.76657499860448,
+        "max": 112.3342999999295,
+        "min": 3.9596000060555525
+      },
+      "preprocess": {
+        "mean": 1.6005806035683163,
+        "p50": 1.5321499995479826,
+        "p95": 2.0816999985981965,
+        "max": 3.3994000041275285,
+        "min": 1.2491999950725585
+      },
+      "inference": {
+        "mean": 15.586891810393166,
+        "p50": 14.928600001439918,
+        "p95": 21.23672500056273,
+        "max": 26.295100004062988,
+        "min": 10.882900001888629
+      },
+      "postprocess": {
+        "mean": 2.3358760057002153,
+        "p50": 1.9638999983726535,
+        "p95": 3.772450003452832,
+        "max": 5.508399997779634,
+        "min": 1.47050000668969
+      },
+      "tracking": {
+        "mean": 1.4582465517524652,
+        "p50": 1.4444500011450145,
+        "p95": 1.984925002034288,
+        "max": 3.398500004550442,
+        "min": 0.7745000038994476
+      },
+      "render": {
+        "mean": 4.651264798782392,
+        "p50": 4.655700002331287,
+        "p95": 5.853075001141406,
+        "max": 8.786300000792835,
+        "min": 2.9262999960337766
+      },
+      "write": {
+        "mean": 0.019413218289063762,
+        "p50": 0.018699996871873736,
+        "p95": 0.023099995814845897,
+        "max": 0.17189999925903976,
+        "min": 0.012299999070819467
+      },
+      "detect_wall": {
+        "mean": 20.78358290256655,
+        "p50": 20.17820000037318,
+        "p95": 27.535749997696257,
+        "max": 34.13960000034422,
+        "min": 14.968199997383635
+      },
+      "total": {
+        "mean": 26.926890804844888,
+        "p50": 26.307250005629612,
+        "p95": 34.17792501022632,
+        "max": 41.36750001634937,
+        "min": 20.12739999918267
+      }
+    },
+    "avg_fps_pipeline": 37.13759628794842,
+    "avg_fps_inference_only": 64.15647276984441,
+    "wall_clock_fps": 36.165248435545614,
+    "steady_state_wall_s": 19.244994299995597,
+    "total_wall_s": 19.666801700004726,
+    "background_encode_ms": {
+      "mean": 14.689721812947312,
+      "p95": 20.05247499801044
+    }
+  },
+  "memory": {
+    "process_rss_mb": 1394.890625,
+    "cuda_max_allocated_mb": 93.9853515625,
+    "cuda_max_reserved_mb": 120.0
+  },
+  "tracking": {
+    "unique_track_ids": 277,
+    "mean_track_length_frames": 30.898916967509024
+  },
+  "outputs": {
+    "jsonl": "outputs\\demo\\results.jsonl",
+    "csv": "outputs\\demo\\results.csv",
+    "json": "outputs\\demo\\results.json",
+    "mot": "outputs\\demo\\results_mot.txt",
+    "annotated_video": "outputs\\demo\\annotated.mp4"
+  },
+  "output_dir": "outputs\\demo"
+}

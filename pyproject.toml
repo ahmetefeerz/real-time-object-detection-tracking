@@ -1,0 +1,12 @@
+[project]
+name = "rtdt"
+version = "1.0.0"
+description = "Real-time object detection and multi-object tracking (YOLO + ByteTrack)"
+readme = "README.md"
+license = "AGPL-3.0-only"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["model: runs real YOLO inference (needs weights/yolo26n.pt)"]
+addopts = "-q"

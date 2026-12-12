@@ -1,0 +1,27 @@
+# Default runtime configuration. CLI flags override these values.
+model: auto            # auto -> yolo26s.pt on CUDA, yolo26n.pt on CPU
+device: auto           # auto | cpu | cuda | cuda:0
+conf: 0.25
+iou: 0.7
+imgsz: 640
+classes: null          # e.g. [person, car, truck]
+half: false            # FP16, CUDA only
+batch_size: 1          # >1 batches frames per inference call (files only)
+frame_stride: 1        # detect on every Nth frame
+max_frames: null
+threaded_decode: true
+warmup_frames: 10
+tracking: true
+tracker:
+  track_high_thresh: 0.25
+  track_low_thresh: 0.1
+  new_track_thresh: 0.25
+  track_buffer: 30
+  match_thresh: 0.8
+  fuse_score: true
+output_dir: outputs
+save_video: true
+export_formats: [json, jsonl, csv, mot]
+show: false
+trail_length: 30
+weights_dir: weights

@@ -1,0 +1,12 @@
+# Versions verified in docs/PERFORMANCE.md runs (Python 3.14, Windows 11).
+# Install PyTorch first for your hardware (see README):
+#   CUDA 12.8: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#   CPU only : pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+ultralytics==8.4.234
+opencv-python==5.1.0.95
+numpy>=1.26
+scipy>=1.11
+pyyaml>=6.0
+psutil>=5.9
+matplotlib>=3.8
+lap>=0.5.12
